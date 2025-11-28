@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+   <title>Pizzas E Promocoes</title>
+   <link rel="stylesheet" href="styles.css">
+
+   <script src="script.js"></script>
+   <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+   <nav class="navbar" id="navbar">
+      <div class="logo">
+         <img src="Imagens/logo.png" alt="Logo" />
+      </div>
+      <div class="menu" id="menu">
+         <a href="#" class="active"><i class="fas fa-home"></i><span class="menu-text"> INICIO </span></a>
+         <a href="#"><i class="fas fa-clipboard-list"></i><span class="menu-text"> MENU </span></a>
+         <a href="#"><i class="fas fa-phone"></i><span class="menu-text"> CONTATO </span></a>
+         <a href="#"><i class="fas fa-search"></i><span class="menu-text"> PESQUISA </span></a>
+         <a href="#"><i class="fas fa-shopping-cart"></i><span class="menu-text"> CARRINHO </span></a>
+      </div>
+   </nav>
+
+   <!-- Botão hamburger -->
+   <div class="menu-toggle" id="menuToggle" title="Abrir/Fechar Menu" aria-label="Abrir Menu" role="button"
+      tabindex="0">
+      <div></div>
+      <div></div>
+      <div></div>
+   </div>
+
+   <!-- Botão Sacola -->
+   <div class="CardPizzas">
+      <div class="BordaP"></div>
+      <div class="Bloco Bloco1"></div>
+      <div class="Bloco Bloco2"></div>
+      <div class="Bloco Bloco3"></div>
+      <div class="Bloco Bloco4"></div>
+      <div class="Bloco Bloco5"></div>
+      <div class="Bloco Bloco6"></div>
+      <div class="Bloco Bloco7"></div>
+      <div class="Bloco Bloco8"></div>
+      <div class="Bloco Bloco9"></div>
+      <div class="CardFornoP"></div>
+      <div class="PizzaFornaria">
+         <div class="container">
+            <div class="rotating" id="rotating">
+               <div class="imagem imagem1" id="imagem1"></div>
+               <div class="imagem imagem2" id="imagem2"></div>
+            </div>
+         </div>
+      </div>
+      <div class="sobreposto">
+         <img src="Imagens/divisa.png">
+      </div>
+   </div>
+   <div class="CardPromos">
+      <h1 class="promo-title">PROMOÇÕES</h1>
+      <button class="btn-nav left-btn" aria-label="Slide anterior">
+         <img src="https://img.icons8.com/ios-filled/60/000000/chevron-left.png" alt="Anterior" />
+      </button>
+      <div class="slider"></div>
+      <button class="btn-nav right-btn" aria-label="Próximo slide">
+         <img src="https://img.icons8.com/ios-filled/60/000000/chevron-right.png" alt="Próximo" />
+      </button>
+   </div>
+   <div class="CardMenu">
+      <h1 class="menu-title">MENU</h1>
+      <div class="circle-group">
+         <div class="circle circle-dark-red"></div>
+         <div class="circle circle-green"></div>
+         <div class="circle circle-orange"></div>
+         <div class="circle circle-dark-brown"></div>
+      </div>
+   </div>
+   <div class="CardLocation">
+      <a href="https://www.google.com/maps/search/?api=1&query=-25.979366, -52.562563" target="_blank"
+         rel="noopener noreferrer">
+         <div class="ImgLocation">
+            <img src="Imagens/Location.png" alt="Clique para ver a localização no Google Maps">
+         </div>
+      </a>
+   </div>
+   <div class="CardFooter">
+      <section class="delivery-cta">
+         <div class="cta-content">
+            <div class="icon-bike">
+               <i class="fa-solid fa-motorcycle"></i>
+            </div>
+            <div class="text-content">
+               <h2>Bateu a preguiça? <br> Pede um Toca Delivery!</h2>
+               <p>O Delivery da Toca tá sempre pronto pra salvar a sua fome. Escolha sua pizza favorita e aproveite sem
+                  sair de casa!</p>
+            </div>
+         </div>
+      </section>
+      <footer class="main-footer">
+         <div class="wave-container">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+               <path
+                  d="M0,64L48,69.3C96,75,192,85,288,80C384,75,480,53,576,48C672,43,768,53,864,69.3C960,85,1056,107,1152,106.7C1248,107,1344,85,1392,74.7L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+                  fill="#3b2721"></path>
+            </svg>
+         </div>
+
+         <div class="footer-content">
+            <div class="footer-logo">
+               <img src="Imagens/Logo.png" alt="Logo Toca da Pizza">
+            </div>
+
+            <nav class="footer-nav-main">
+               <a href="#">App Toca</a>
+               <a href="#">Sobre a Toca</a>
+               <a href="#">Trabalhe conosco</a>
+               <a href="#">Seja um franqueado</a>
+               <a href="#">Relações com investidores</a>
+            </nav>
+
+            <nav class="footer-nav-secondary">
+               <a href="#">Diretrizes de Privacidade</a>
+               <a href="#">Regulamento do Clube Toca</a>
+               <a href="#">Política de Publicidade</a>
+               <a href="#">Informações Legais</a>
+               <a href="#">Opções de Privacidade</a>
+            </nav>
+
+            <div class="social-section">
+               <p>Compartilhe algo delicioso</p>
+               <div class="social-icons">
+                  <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+                  <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+               </div>
+            </div>
+         </div>
+      </footer>
+   </div>
+</body>
+
+</html>
